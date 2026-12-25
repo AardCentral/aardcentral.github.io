@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "description": "Curated Aardwolf MUSHclient plugin contributors extracted verbatim from AardCentral index.html.",
+  "defaults": {
+    "include_forks": false,
+    "include_archived": true,
+    "xml_header_bytes": 32768
+  },
+  "sources": [
+    {
+      "name": "Algaru",
+      "type": "user",
+      "url": "https://github.com/algaru-aard?tab=repositories",
+      "owner": "algaru-aard",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Areia",
+      "type": "user",
+      "url": "https://github.com/AreiaAard?tab=repositories",
+      "owner": "AreiaAard",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Alison",
+      "type": "user",
+      "url": "https://github.com/AlisonMAir?tab=repositories",
+      "owner": "AlisonMAir",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Anssett",
+      "type": "repo",
+      "url": "https://github.com/Anssett/Aard-Plugins",
+      "owner": "Anssett",
+      "repo": "Aard-Plugins",
+      "default_branch_hint": "main",
+      "notes": ""
+    },
+    {
+      "name": "Bast",
+      "type": "repo",
+      "url": "https://github.com/endavis/bastmush?tab=repositories",
+      "owner": "endavis",
+      "repo": "bastmush",
+      "default_branch_hint": "release",
+      "notes": "Original link includes ?tab=repositories query param on a single-repo URL. Non-standard default branch: release."
+    },
+    {
+      "name": "Crowley",
+      "type": "user",
+      "url": "https://github.com/AardCrowley?tab=repositories",
+      "owner": "AardCrowley",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Danj",
+      "type": "user",
+      "url": "https://github.com/danj2k?tab=repositories",
+      "owner": "danj2k",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Dunnaakr",
+      "type": "repo",
+      "url": "https://github.com/AardDunnaakr/Aardwolf-Plugins",
+      "owner": "AardDunnaakr",
+      "repo": "Aardwolf-Plugins",
+      "default_branch_hint": "main",
+      "notes": ""
+    },
+    {
+      "name": "Durel",
+      "type": "user",
+      "url": "https://github.com/Aardurel?tab=repositories",
+      "owner": "Aardurel",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Deathr",
+      "type": "user",
+      "url": "https://github.com/AardPlugins?tab=repositories",
+      "owner": "AardPlugins",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Endymion",
+      "type": "user",
+      "url": "https://github.com/aardlyworthit?tab=repositories",
+      "owner": "aardlyworthit",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Enne",
+      "type": "repo",
+      "url": "https://github.com/ns-studios/aardenne",
+      "owner": "ns-studios",
+      "repo": "aardenne",
+      "canonical_full_name": "ns-studios/Aardenne",
+      "default_branch_hint": "main",
+      "notes": "Canonical casing on GitHub: ns-studios/Aardenne."
+    },
+    {
+      "name": "Epsilon",
+      "type": "repo",
+      "url": "https://github.com/etmoonshade/EppyAardPlugins",
+      "owner": "etmoonshade",
+      "repo": "EppyAardPlugins",
+      "default_branch_hint": "main",
+      "notes": ""
+    },
+    {
+      "name": "Galaban",
+      "type": "user",
+      "url": "https://github.com/galaban?tab=repositories",
+      "owner": "galaban",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Hadar",
+      "type": "repo",
+      "url": "https://github.com/zzyzzyzzx/Hadar?tab=repositories",
+      "owner": "zzyzzyzzx",
+      "repo": "Hadar",
+      "default_branch_hint": "master",
+      "notes": "Original link includes ?tab=repositories query param on a single-repo URL."
+    },
+    {
+      "name": "Kelaire",
+      "type": "user",
+      "url": "https://github.com/KelaireAard?tab=repositories",
+      "owner": "KelaireAard",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "KoopaTroopa",
+      "type": "user",
+      "url": "https://github.com/xeryax?tab=repositories",
+      "owner": "xeryax",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "KumoGami",
+      "type": "repo",
+      "url": "https://github.com/chenasraf/aardwolf",
+      "owner": "chenasraf",
+      "repo": "aardwolf",
+      "default_branch_hint": "master",
+      "notes": ""
+    },
+    {
+      "name": "Level",
+      "type": "user",
+      "url": "https://github.com/Level8027?tab=repositories",
+      "owner": "Level8027",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Memnoch",
+      "type": "user",
+      "url": "https://github.com/Memnoch1244?tab=repositories",
+      "owner": "Memnoch1244",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Mendaloth",
+      "type": "user",
+      "url": "https://github.com/mendaloth?tab=repositories",
+      "owner": "mendaloth",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Nohh",
+      "type": "user",
+      "url": "https://github.com/nohbdy?tab=repositories",
+      "owner": "nohbdy",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Orphean",
+      "type": "user",
+      "url": "https://github.com/aardorphean?tab=repositories",
+      "owner": "aardorphean",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Pringle",
+      "type": "user",
+      "url": "https://github.com/AardPringle?tab=repositories",
+      "owner": "AardPringle",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Pwar",
+      "type": "user",
+      "url": "https://github.com/hudmond?tab=repositories",
+      "owner": "hudmond",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
+      "name": "Rhuli",
+      "type": "repo",
+      "url": "https://github.com/jaybopp82/AardRhuli",
+      "owner": "jaybopp82",
+      "repo": "AardRhuli",
+      "default_branch_hint": "main",
+      "notes": ""
+    },
+    {
+      "name": "Sath",
+      "type": "repo",
+      "url": "https://github.com/SethBling/AardwolfPlugins",
+      "owner": "SethBling",
+      "repo": "AardwolfPlugins",
+      "default_branch_hint": "master",
+      "notes": ""
+    },
+    {
+      "name": "Szzilleriel",
+      "type": "org",
+      "url": "https://github.com/orgs/aardSzz/repositories",
+      "owner": "aardSzz",
+      "include_forks": false,
+      "notes": "GitHub organization repository listing."
+    },
+    {
+      "name": "Tallimos",
+      "type": "user",
+      "url": "https://github.com/tallimos?tab=repositories",
+      "owner": "tallimos",
+      "include_forks": false,
+      "notes": ""
+    }
+  ]
+}

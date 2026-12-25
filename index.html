@@ -1,128 +1,210 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-   <title>AardCentral</title>
-   <link rel="stylesheet" type="text/css" href="src/styles.css">
-   <link rel="icon" href="src/favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AardCentral — Aardwolf MUSHclient Plugin Hub</title>
+  <meta name="description" content="A centralized, searchable directory of Aardwolf MUSHclient plugins and scripts from curated community contributors.">
+  <link rel="icon" href="src/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body class="dark-mode">
-  <div class="mode-switch">
-  <div id="theme-toggle" class="theme-toggle" style="background-color: navy;">
-    <span class="icon sun-icon">☀️</span>
-    <span class="icon moon-icon">🌙</span>
-  </div>
-</div>
-   <h1><center>AardCentral</center></h1>
-   <div class="content">
-      <p>This site was created to serve as a centralized hub for all scripts related to <a href="https://www.aardwolf.com/" target="_blank">Aardwolf</a>. There are several
-         players who contribute to a quality-of-life playing experience, but one generally has to know who the players
-         are and what they have to offer. By keeping a central hub, players can bookmark this site and see what others
-         have to offer.</p>
-      <p>If your site is missing, please <a href="https://github.com/AardCentral/aardcentral.github.io/issues/new/choose" target="_blank">submit an issue</a> (or better yet, send a note to me in-game) to have it added.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">⚔</div>
+        <div>
+          <h1 class="brand-title">AardCentral</h1>
+          <p class="brand-subtitle">Community hub for <a href="https://www.aardwolf.com/" target="_blank" rel="noopener noreferrer">Aardwolf</a> MUSHclient plugins &amp; scripts</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="https://github.com/AardCentral/aardcentral.github.io/issues/new/choose" target="_blank" rel="noopener noreferrer">Submit a Repo</a>
+        <button id="theme-toggle" class="btn btn-icon" type="button" aria-label="Toggle color theme" title="Toggle dark/light mode">
+          <span class="sun-icon" aria-hidden="true">☀️</span>
+          <span class="moon-icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro-card" aria-label="About AardCentral">
       <p>
-         <font color="red"><b>Disclaimer:</b></font>
-         <font class="disclaimer">All efforts are made to ensure the scripts are legal for use with Aardwolf. If someone
-            finds a questionable script, please verify it is legal before using it. Report questionable scripts to
-            Crowley so that they may be removed until investigated. Thank you. Additionally, if you find a questionable
-            script and choose to use it anyway, all consequences are your own and I hold no responsibility for your
-            actions. Please follow the rules of Aardwolf.</font>
+        This site serves as a centralized hub for scripts related to
+        <a href="https://www.aardwolf.com/" target="_blank" rel="noopener noreferrer">Aardwolf</a>.
+        Several players contribute quality-of-life plugins, but players generally have to know who writes them and where to look. Bookmark this page to search plugins across curated repositories or jump straight to an author's GitHub.
       </p>
-   </div>
-   <p>
-      <center><h2>Contributors</h2></center>
-   <p>
-   <div class="container">
-      <ul class="menu">
-         <li><a href="https://github.com/algaru-aard?tab=repositories" target="_blank">Algaru</a></li>
-         <li><a href="https://github.com/AreiaAard?tab=repositories" target="_blank">Areia</a></li>
-         <li><a href="https://github.com/AlisonMAir?tab=repositories" target="_blank">Alison</a></li>
-         <li><a href="https://github.com/Anssett/Aard-Plugins" target="_blank">Anssett</a></li>
-         <li><a href="https://github.com/endavis/bastmush?tab=repositories" target="_blank">Bast</a></li>
-         <li><a href="https://github.com/AardCrowley?tab=repositories" target="_blank">Crowley</a></li>
-         <li><a href="https://github.com/danj2k?tab=repositories" target="_blank">Danj</a></li>
-         <li><a href="https://github.com/AardDunnaakr/Aardwolf-Plugins" target="_blank">Dunnaakr</a></li>
-         <li><a href="https://github.com/Aardurel?tab=repositories" target="_blank">Durel</a></li>
-         <li><a href="https://github.com/AardPlugins?tab=repositories" target="_blank">Deathr</a></li>
-         <li><a href="https://github.com/aardlyworthit?tab=repositories" target="_blank">Endymion</a></li>
-         <li><a href="https://github.com/ns-studios/aardenne" target="_blank">Enne</a></li>
-         <li><a href="https://github.com/etmoonshade/EppyAardPlugins" target="_blank">Epsilon</a></li>
-         <li><a href="https://github.com/galaban?tab=repositories" target="_blank">Galaban</a></li>
-         <li><a href="https://github.com/zzyzzyzzx/Hadar?tab=repositories" target="_blank">Hadar</a></li>
-         <li><a href="https://github.com/KelaireAard?tab=repositories" target="_blank">Kelaire</a></li>
-         <li><a href="https://github.com/xeryax?tab=repositories" target="_blank">KoopaTroopa</a></li>
-         <li><a href="https://github.com/chenasraf/aardwolf" target="_blank">KumoGami</a></li>
-         <li><a href="https://github.com/Level8027?tab=repositories" target="_blank">Level</a></li>
-         <li><a href="https://github.com/Memnoch1244?tab=repositories" target="_blank">Memnoch</a></li>
-         <li><a href="https://github.com/mendaloth?tab=repositories" target="_blank">Mendaloth</a></li>
-         <li><a href="https://github.com/nohbdy?tab=repositories" target="_blank">Nohh</a></li>
-         <li><a href="https://github.com/aardorphean?tab=repositories" target="_blank">Orphean</a></li>
-         <li><a href="https://github.com/AardPringle?tab=repositories" target="_blank">Pringle</a></li>
-         <li><a href="https://github.com/hudmond?tab=repositories" target="_blank">Pwar</a></li>
-         <li><a href="https://github.com/jaybopp82/AardRhuli" target="_blank">Rhuli</a></li>
-         <li><a href="https://github.com/SethBling/AardwolfPlugins" target="_blank">Sath</a></li>
-         <li><a href="https://github.com/orgs/aardSzz/repositories" target="_blank">Szzilleriel</a></li>
-         <li><a href="https://github.com/tallimos?tab=repositories" target="_blank">Tallimos</a></li>
-      </ul>
-   </div>
-   <script>
-function updateThemeButton() {
-  var themeToggle = document.getElementById('theme-toggle');
-  var sunIcon = themeToggle.querySelector('.sun-icon');
-  var moonIcon = themeToggle.querySelector('.moon-icon');
+      <p>
+        If your site is missing, please
+        <a href="https://github.com/AardCentral/aardcentral.github.io/issues/new/choose" target="_blank" rel="noopener noreferrer">submit an issue</a>
+        (or better yet, send a note to me in-game) to have it added.
+      </p>
+      <div class="disclaimer-box" role="note">
+        <strong class="disclaimer-label">Disclaimer:</strong>
+        <span>
+          All efforts are made to ensure the scripts are legal for use with Aardwolf. If someone finds a questionable script, please verify it is legal before using it. Report questionable scripts to Crowley so that they may be removed until investigated. Thank you. Additionally, if you find a questionable script and choose to use it anyway, all consequences are your own and I hold no responsibility for your actions. Please follow the rules of Aardwolf.
+        </span>
+      </div>
+    </section>
 
-  // Calculate the border width and icon size based on the current zoom level
-  var borderWidth = 2 / window.devicePixelRatio;
-  var iconSize = 20 / window.devicePixelRatio;
+    <section class="stats-bar" aria-label="Index status">
+      <div class="stat-pill">
+        <span class="stat-label">Contributors</span>
+        <strong id="stat-contributors">29</strong>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-label">Indexed Plugins</span>
+        <strong id="stat-plugins">—</strong>
+      </div>
+      <div class="stat-pill">
+        <span class="stat-label">Repos Scanned</span>
+        <strong id="stat-repos">—</strong>
+      </div>
+      <div class="stat-pill stat-pill-wide">
+        <span class="stat-label">Last Indexed</span>
+        <strong id="stat-updated">Pending first workflow run</strong>
+      </div>
+    </section>
 
-  if (document.body.classList.contains('light-mode')) {
-    themeToggle.style.backgroundColor = 'deepskyblue';
-    sunIcon.style.display = 'inline';
-    moonIcon.style.display = 'none';
-  } else {
-    themeToggle.style.backgroundColor = 'navy';
-    sunIcon.style.display = 'none';
-    moonIcon.style.display = 'inline';
-  }
+    <details class="install-guide">
+      <summary>How to install a MUSHclient plugin</summary>
+      <ol>
+        <li>Click <strong>Raw .xml</strong> on any plugin card below (or save the file from GitHub using <em>Download raw file</em>).</li>
+        <li>Place the <code>.xml</code> file inside your MUSHclient <code>worlds/plugins/</code> folder (alongside any required Lua modules or assets from the same repo folder).</li>
+        <li>In MUSHclient, open <strong>File → Plugins</strong> (or press <code>Ctrl+Shift+P</code>), click <strong>Add…</strong>, and select the <code>.xml</code> file.</li>
+        <li>Many plugins ship with a built-in help command—check the plugin's repo README or type its alias (often <code>help &lt;name&gt;</code>) in-game.</li>
+      </ol>
+    </details>
 
-  // Apply the calculated border width and icon size
-  themeToggle.style.borderWidth = borderWidth + "px";
-  sunIcon.style.fontSize = iconSize + "px";
-  moonIcon.style.fontSize = iconSize + "px";
-}
+    <div class="directory-layout">
+      <aside class="contributors-sidebar" aria-labelledby="contributors-heading">
+        <button
+          id="sidebar-toggle"
+          class="sidebar-mobile-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="sidebar-panel"
+        >
+          <span class="sidebar-mobile-label">
+            <strong id="sidebar-toggle-text">Contributors (29)</strong>
+          </span>
+          <span class="sidebar-chevron" aria-hidden="true">▾</span>
+        </button>
 
-// Add a listener to update the border width and icon size when the window is resized
-window.addEventListener('resize', updateThemeButton);
+        <div id="sidebar-panel" class="sidebar-panel">
+          <div class="sidebar-header">
+            <h2 id="contributors-heading">Contributors</h2>
+            <span id="sidebar-count" class="sidebar-total">29</span>
+          </div>
 
-document.getElementById('theme-toggle').addEventListener('click', function () {
-  document.body.classList.toggle('light-mode');
-  document.body.classList.toggle('dark-mode');
-  updateThemeButton();
+          <div class="sidebar-filter-wrap">
+            <label for="contributor-search" class="sr-only">Filter contributors</label>
+            <input id="contributor-search" type="search" placeholder="Filter authors…" autocomplete="off">
+          </div>
 
-  // Save the user's preference in localStorage
-  if (document.body.classList.contains('light-mode')) {
-    localStorage.setItem('theme', 'light');
-  } else {
-    localStorage.setItem('theme', 'dark');
-  }
-});
+          <ul id="contributors-sidebar-list" class="sidebar-list" role="list">
+            <li class="sidebar-item">
+              <button type="button" class="contributor-btn is-active" data-contributor="" aria-pressed="true">
+                <span class="contributor-name">All Contributors</span>
+                <span class="count-badge count-badge-all" hidden></span>
+              </button>
+            </li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Algaru" aria-pressed="false"><span class="contributor-name">Algaru</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/algaru-aard?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Algaru on GitHub" aria-label="Open Algaru on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Areia" aria-pressed="false"><span class="contributor-name">Areia</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/AreiaAard?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Areia on GitHub" aria-label="Open Areia on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Alison" aria-pressed="false"><span class="contributor-name">Alison</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/AlisonMAir?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Alison on GitHub" aria-label="Open Alison on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Anssett" aria-pressed="false"><span class="contributor-name">Anssett</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/Anssett/Aard-Plugins" target="_blank" rel="noopener noreferrer" title="Open Anssett on GitHub" aria-label="Open Anssett on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Bast" aria-pressed="false"><span class="contributor-name">Bast</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/endavis/bastmush?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Bast on GitHub" aria-label="Open Bast on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Crowley" aria-pressed="false"><span class="contributor-name">Crowley</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/AardCrowley?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Crowley on GitHub" aria-label="Open Crowley on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Danj" aria-pressed="false"><span class="contributor-name">Danj</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/danj2k?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Danj on GitHub" aria-label="Open Danj on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Dunnaakr" aria-pressed="false"><span class="contributor-name">Dunnaakr</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/AardDunnaakr/Aardwolf-Plugins" target="_blank" rel="noopener noreferrer" title="Open Dunnaakr on GitHub" aria-label="Open Dunnaakr on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Durel" aria-pressed="false"><span class="contributor-name">Durel</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/Aardurel?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Durel on GitHub" aria-label="Open Durel on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Deathr" aria-pressed="false"><span class="contributor-name">Deathr</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/AardPlugins?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Deathr on GitHub" aria-label="Open Deathr on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Endymion" aria-pressed="false"><span class="contributor-name">Endymion</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/aardlyworthit?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Endymion on GitHub" aria-label="Open Endymion on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Enne" aria-pressed="false"><span class="contributor-name">Enne</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/ns-studios/aardenne" target="_blank" rel="noopener noreferrer" title="Open Enne on GitHub" aria-label="Open Enne on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Epsilon" aria-pressed="false"><span class="contributor-name">Epsilon</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/etmoonshade/EppyAardPlugins" target="_blank" rel="noopener noreferrer" title="Open Epsilon on GitHub" aria-label="Open Epsilon on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Galaban" aria-pressed="false"><span class="contributor-name">Galaban</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/galaban?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Galaban on GitHub" aria-label="Open Galaban on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Hadar" aria-pressed="false"><span class="contributor-name">Hadar</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/zzyzzyzzx/Hadar?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Hadar on GitHub" aria-label="Open Hadar on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Kelaire" aria-pressed="false"><span class="contributor-name">Kelaire</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/KelaireAard?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Kelaire on GitHub" aria-label="Open Kelaire on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="KoopaTroopa" aria-pressed="false"><span class="contributor-name">KoopaTroopa</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/xeryax?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open KoopaTroopa on GitHub" aria-label="Open KoopaTroopa on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="KumoGami" aria-pressed="false"><span class="contributor-name">KumoGami</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/chenasraf/aardwolf" target="_blank" rel="noopener noreferrer" title="Open KumoGami on GitHub" aria-label="Open KumoGami on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Level" aria-pressed="false"><span class="contributor-name">Level</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/Level8027?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Level on GitHub" aria-label="Open Level on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Memnoch" aria-pressed="false"><span class="contributor-name">Memnoch</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/Memnoch1244?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Memnoch on GitHub" aria-label="Open Memnoch on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Mendaloth" aria-pressed="false"><span class="contributor-name">Mendaloth</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/mendaloth?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Mendaloth on GitHub" aria-label="Open Mendaloth on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Nohh" aria-pressed="false"><span class="contributor-name">Nohh</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/nohbdy?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Nohh on GitHub" aria-label="Open Nohh on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Orphean" aria-pressed="false"><span class="contributor-name">Orphean</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/aardorphean?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Orphean on GitHub" aria-label="Open Orphean on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Pringle" aria-pressed="false"><span class="contributor-name">Pringle</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/AardPringle?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Pringle on GitHub" aria-label="Open Pringle on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Pwar" aria-pressed="false"><span class="contributor-name">Pwar</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/hudmond?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Pwar on GitHub" aria-label="Open Pwar on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Rhuli" aria-pressed="false"><span class="contributor-name">Rhuli</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/jaybopp82/AardRhuli" target="_blank" rel="noopener noreferrer" title="Open Rhuli on GitHub" aria-label="Open Rhuli on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Sath" aria-pressed="false"><span class="contributor-name">Sath</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/SethBling/AardwolfPlugins" target="_blank" rel="noopener noreferrer" title="Open Sath on GitHub" aria-label="Open Sath on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Szzilleriel" aria-pressed="false"><span class="contributor-name">Szzilleriel</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/orgs/aardSzz/repositories" target="_blank" rel="noopener noreferrer" title="Open Szzilleriel on GitHub" aria-label="Open Szzilleriel on GitHub">↗</a></li>
+            <li class="sidebar-item"><button type="button" class="contributor-btn" data-contributor="Tallimos" aria-pressed="false"><span class="contributor-name">Tallimos</span><span class="count-badge" hidden></span></button><a class="contributor-ext" href="https://github.com/tallimos?tab=repositories" target="_blank" rel="noopener noreferrer" title="Open Tallimos on GitHub" aria-label="Open Tallimos on GitHub">↗</a></li>
+          </ul>
+        </div>
+      </aside>
 
-// Load the user's preference from localStorage if it's set, otherwise use the OS theme preference
-var savedTheme = localStorage.getItem('theme');
-if (savedTheme) {
-  if (savedTheme === 'light') {
-    document.body.classList.replace('dark-mode', 'light-mode');
-  } else {
-    document.body.classList.replace('light-mode', 'dark-mode');
-  }
-} else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-  document.body.classList.replace('light-mode', 'dark-mode');
-} else {
-  document.body.classList.replace('dark-mode', 'light-mode');
-}
+      <section class="plugins-section" aria-labelledby="plugins-heading">
+        <div class="section-header">
+          <h2 id="plugins-heading">Plugin Browser</h2>
+          <span id="results-count" class="results-count"></span>
+        </div>
 
-updateThemeButton();
+        <div class="controls-bar">
+          <div class="search-wrap">
+            <label for="search-input" class="sr-only">Search plugins</label>
+            <input id="search-input" type="search" placeholder="Search by name, purpose, author, or repo…" autocomplete="off">
+          </div>
+          <div class="select-wrap">
+            <label for="contributor-filter" class="sr-only">Filter by contributor</label>
+            <select id="contributor-filter">
+              <option value="">All Contributors</option>
+            </select>
+          </div>
+          <div class="select-wrap">
+            <label for="sort-select" class="sr-only">Sort plugins</label>
+            <select id="sort-select">
+              <option value="name-asc">Sort: Name (A–Z)</option>
+              <option value="name-desc">Sort: Name (Z–A)</option>
+              <option value="updated-desc">Sort: Recently Updated</option>
+              <option value="author-asc">Sort: Author (A–Z)</option>
+            </select>
+          </div>
+        </div>
 
-   </script>
+        <div id="plugin-fallback" class="fallback-card" hidden>
+          <h3>Plugin index not generated yet</h3>
+          <p>
+            <code>plugins.json</code> hasn't been generated in this repository yet. Once the
+            <strong>Index Aardwolf Plugins</strong> GitHub Action runs (or you run
+            <code>python3 scripts/index_plugins.py</code> locally), searchable plugin cards will appear here automatically.
+          </p>
+          <p class="fallback-hint">In the meantime, use the Contributors sidebar to jump straight to any author's GitHub.</p>
+        </div>
+
+        <div id="plugin-grid" class="plugin-grid" aria-live="polite"></div>
+
+        <div id="empty-state" class="fallback-card" hidden>
+          <h3>No matching plugins</h3>
+          <p>Try clearing your search query or switching the contributor filter back to <strong>All Contributors</strong>.</p>
+          <button id="reset-filters-btn" class="btn btn-secondary" type="button">Reset Filters</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>AardCentral · Community-curated Aardwolf MUSHclient plugins</span>
+      <span class="footer-links">
+        <a href="https://github.com/AardCentral/aardcentral.github.io" target="_blank" rel="noopener noreferrer">GitHub</a>
+        ·
+        <a href="https://www.aardwolf.com/" target="_blank" rel="noopener noreferrer">Aardwolf</a>
+        ·
+        <a href="privacy.html">Privacy</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
