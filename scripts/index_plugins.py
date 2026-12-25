@@ -205,7 +205,35 @@ def resolve_source_repos(source: dict[str, Any], defaults: dict[str, Any]) -> tu
     return filtered, notes
 
 
-def index_plugins(sources_path: str, output_path: str, limit_sources: int | None = None, dry_run: bool = False) -> int:
+def load_existing_first_seen(output_path: str) -> tuple[bool, dict[tuple[str, str], str | None]]:
+    """Load previous plugins.json to preserve first_seen dates without stamping baseline entries."""
+    if not os.path.exists(output_path):
+        return False, {}
+    try:
+        with open(output_path, "r", encoding="utf-8") as f:
+            prev = json.load(f)
+    except Exception as e:
+        print(f"[WARN] Could not read existing {output_path}: {e}", file=sys.stderr)
+        return False, {}
+
+    prev_plugins = prev.get("plugins")
+    if not isinstance(prev_plugins, list):
+        return False, {}
+
+    seen_map: dict[tuple[str, str], str | None] = {}
+    for item in prev_plugins:
+        if not isinstance(item, dict):
+            continue
+        repo = (item.get("repo") or "").strip().lower()
+        p = (item.get("path") or "").strip().lower()
+        if not repo or not p:
+            continue
+        fs = item.get("first_seen")
+        seen_map[(repo, p)] = fs.strip() if isinstance(fs, str) and fs.strip() else None
+    return True, seen_map
+
+
+def index_plugins(sources_path: str, output_path: str, limit_sources: int | None = None, dry_run: bool = False, mark_new: bool = False) -> int:
     with open(sources_path, "r", encoding="utf-8") as f:
         cfg = json.load(f)
 
@@ -214,6 +242,10 @@ def index_plugins(sources_path: str, output_path: str, limit_sources: int | None
     sources = cfg.get("sources", [])
     if limit_sources is not None:
         sources = sources[:limit_sources]
+
+    has_prev_index, prev_first_seen = load_existing_first_seen(output_path)
+    today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    new_plugins_count = 0
 
     plugins: list[dict[str, Any]] = []
     seen_keys: set[tuple[str, str]] = set()
@@ -233,6 +265,7 @@ def index_plugins(sources_path: str, output_path: str, limit_sources: int | None
             "name": name,
             "type": source.get("type"),
             "url": source.get("url"),
+            "added": source.get("added") or None,
             "status": "ok",
             "repos_scanned": 0,
             "xml_checked": 0,
@@ -318,6 +351,15 @@ def index_plugins(sources_path: str, output_path: str, limit_sources: int | None
                     continue
 
                 seen_keys.add(key)
+                stable_key = (full_name.lower(), path.lower())
+                if stable_key in prev_first_seen:
+                    first_seen = prev_first_seen[stable_key]
+                elif has_prev_index or mark_new:
+                    first_seen = today_utc
+                    new_plugins_count += 1
+                else:
+                    first_seen = None
+
                 plugin_record = {
                     "name": attrs.get("name") or os.path.splitext(os.path.basename(path))[0],
                     "author": attrs.get("author") or name,
@@ -334,6 +376,7 @@ def index_plugins(sources_path: str, output_path: str, limit_sources: int | None
                     "raw_url": raw_url,
                     "default_branch": default_branch,
                     "pushed_at": pushed_at,
+                    "first_seen": first_seen,
                     "archived": archived,
                 }
                 plugins.append(plugin_record)
@@ -356,6 +399,7 @@ def index_plugins(sources_path: str, output_path: str, limit_sources: int | None
             "xml_files_checked": total_xml_checked,
             "non_plugin_xml_skipped": total_non_plugin_xml,
             "plugins_indexed": len(plugins),
+            "new_plugins_detected": new_plugins_count,
             "error_count": len(errors),
             "rate_limited": rate_limited,
         },
@@ -384,8 +428,9 @@ def main() -> int:
     parser.add_argument("--output", default="plugins.json", help="Path to output plugins.json")
     parser.add_argument("--limit-sources", type=int, default=None, help="Scan only the first N sources")
     parser.add_argument("--dry-run", action="store_true", help="Do not write plugins.json")
+    parser.add_argument("--mark-new", action="store_true", help="Stamp unseen plugins with today's UTC date even when no prior plugins.json exists")
     args = parser.parse_args()
-    return index_plugins(args.sources, args.output, args.limit_sources, args.dry_run)
+    return index_plugins(args.sources, args.output, args.limit_sources, args.dry_run, args.mark_new)
 
 
 if __name__ == "__main__":

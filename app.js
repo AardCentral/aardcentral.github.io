@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  // Show "NEW" badges/dots for plugins and contributors added within this many days.
+  const NEW_BADGE_DAYS = 14;
+
   const state = {
     plugins: [],
     filtered: [],
@@ -8,6 +11,7 @@
     selectedContributor: "",
     sources: [],
     pluginCounts: new Map(),
+    newPluginContributors: new Set(),
   };
 
   const els = {
@@ -71,6 +75,22 @@
       month: "short",
       day: "numeric",
     });
+  }
+
+  function parseDateUtcMs(dateStr) {
+    if (!dateStr || typeof dateStr !== "string") return null;
+    const trimmed = dateStr.trim();
+    if (!trimmed) return null;
+    const normalized = /^\d{4}-\d{2}-\d{2}$/.test(trimmed) ? `${trimmed}T00:00:00Z` : trimmed;
+    const ms = Date.parse(normalized);
+    return Number.isNaN(ms) ? null : ms;
+  }
+
+  function isWithinDays(dateStr, days = NEW_BADGE_DAYS) {
+    const ms = parseDateUtcMs(dateStr);
+    if (ms === null) return false;
+    const diffMs = Date.now() - ms;
+    return diffMs >= -86400000 && diffMs <= days * 86400000;
   }
 
   function getSourcesFromDom() {
@@ -147,10 +167,20 @@
         ? `<span class="count-badge">${count || 0}</span>`
         : `<span class="count-badge" hidden></span>`;
       const isActive = state.selectedContributor === s.name;
+      const isNewContributor = isWithinDays(s.added);
+      const hasNewPlugin = state.loaded && state.newPluginContributors.has(s.name);
+      const indicator = isNewContributor
+        ? `<span class="new-pill" title="New contributor added ${escapeHtml(s.added)}">NEW</span>`
+        : hasNewPlugin
+          ? `<span class="new-dot" title="Has newly added plugins (last ${NEW_BADGE_DAYS} days)" aria-label="Has newly added plugins"></span>`
+          : "";
       rows.push(
         `<li class="sidebar-item" data-name="${escapeHtml(s.name.toLowerCase())}">
           <button type="button" class="contributor-btn${isActive ? " is-active" : ""}" data-contributor="${escapeHtml(s.name)}" aria-pressed="${isActive ? "true" : "false"}">
-            <span class="contributor-name">${escapeHtml(s.name)}</span>
+            <span class="contributor-name-wrap">
+              <span class="contributor-name">${escapeHtml(s.name)}</span>
+              ${indicator}
+            </span>
             ${badge}
           </button>
           <a class="contributor-ext" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" title="Open ${escapeHtml(s.name)} on GitHub" aria-label="Open ${escapeHtml(s.name)} on GitHub">↗</a>
@@ -223,6 +253,11 @@
           const ta = Date.parse(a.pushed_at || a.date_written || 0) || 0;
           return tb - ta || (a.name || "").localeCompare(b.name || "");
         }
+        case "newest-added": {
+          const tb = parseDateUtcMs(b.first_seen) ?? -1;
+          const ta = parseDateUtcMs(a.first_seen) ?? -1;
+          return tb - ta || (a.name || "").localeCompare(b.name || "");
+        }
         case "author-asc":
           return (a.contributor || a.author || "").localeCompare(b.contributor || b.author || "")
             || (a.name || "").localeCompare(b.name || "");
@@ -252,6 +287,9 @@
     els.emptyState.hidden = true;
     const html = list.map((p) => {
       const version = p.version ? `<span class="version-badge">v${escapeHtml(p.version)}</span>` : "";
+      const newBadge = isWithinDays(p.first_seen)
+        ? `<span class="new-badge" title="First seen ${escapeHtml(p.first_seen)}">NEW</span>`
+        : "";
       const purpose = p.purpose ? escapeHtml(p.purpose) : "No description provided in plugin header.";
       const authorLabel = p.contributor && p.author && p.contributor.toLowerCase() !== p.author.toLowerCase()
         ? `${escapeHtml(p.author)} (${escapeHtml(p.contributor)})`
@@ -266,7 +304,7 @@
         <article class="plugin-card">
           <div class="plugin-card-head">
             <h3 class="plugin-title">${escapeHtml(p.name || fileName)}</h3>
-            ${version}
+            ${(newBadge || version) ? `<div class="plugin-badges">${newBadge}${version}</div>` : ""}
           </div>
           <p class="plugin-purpose" title="${purpose}">${purpose}</p>
           <div class="plugin-meta">
@@ -297,9 +335,13 @@
       state.plugins = data.plugins;
       state.loaded = true;
       state.pluginCounts = new Map();
+      state.newPluginContributors = new Set();
       for (const p of state.plugins) {
         const key = p.contributor || p.author || "Unknown";
         state.pluginCounts.set(key, (state.pluginCounts.get(key) || 0) + 1);
+        if (isWithinDays(p.first_seen)) {
+          state.newPluginContributors.add(key);
+        }
       }
 
       if (data.stats) {
@@ -333,7 +375,7 @@
       if (!resp.ok) return;
       const data = await resp.json();
       if (!data || !Array.isArray(data.sources) || data.sources.length === 0) return;
-      state.sources = data.sources.map((s) => ({ name: s.name, url: s.url }));
+      state.sources = data.sources.map((s) => ({ name: s.name, url: s.url, added: s.added || "" }));
       renderSidebar();
       renderContributorOptions();
     } catch (_err) {

@@ -745,3 +745,66 @@ body.light-mode .moon-icon {
     grid-template-columns: 1fr;
   }
 }
+
+/* "New" badges and indicators */
+:root {
+  --new-accent: #2ec27e;
+  --new-bg: rgba(46, 194, 126, 0.16);
+  --new-border: rgba(46, 194, 126, 0.45);
+}
+
+body.light-mode {
+  --new-accent: #137a4b;
+  --new-bg: rgba(19, 122, 75, 0.12);
+  --new-border: rgba(19, 122, 75, 0.38);
+}
+
+.plugin-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.new-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.46rem;
+  border-radius: 999px;
+  background: var(--new-bg);
+  color: var(--new-accent);
+  border: 1px solid var(--new-border);
+  white-space: nowrap;
+}
+
+.contributor-name-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.new-pill {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.06rem 0.34rem;
+  border-radius: 999px;
+  background: var(--new-bg);
+  color: var(--new-accent);
+  border: 1px solid var(--new-border);
+  flex-shrink: 0;
+}
+
+.new-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--new-accent);
+  box-shadow: 0 0 0 2px var(--new-bg);
+  flex-shrink: 0;
+}
