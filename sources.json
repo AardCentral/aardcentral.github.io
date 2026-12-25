@@ -168,6 +168,14 @@
       "notes": ""
     },
     {
+      "name": "Madrox",
+      "type": "user",
+        "url": "https://github.com/aardmadrox/aardwolf-plugins",
+      "owner": "aardmadrox",
+      "include_forks": false,
+      "notes": ""
+    },
+    {
       "name": "Memnoch",
       "type": "user",
       "url": "https://github.com/Memnoch1244?tab=repositories",
