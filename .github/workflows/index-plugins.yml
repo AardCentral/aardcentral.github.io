@@ -1,0 +1,48 @@
+name: Index Aardwolf Plugins
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "sources.json"
+      - "scripts/index_plugins.py"
+      - ".github/workflows/index-plugins.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run plugin indexer
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/index_plugins.py --sources sources.json --output plugins.json
+
+      - name: Commit plugins.json if changed
+        run: |
+          if git diff --quiet -- plugins.json && [ -n "$(git ls-files -- plugins.json)" ]; then
+            echo "No changes to plugins.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins.json
+          if git diff --cached --quiet; then
+            echo "Nothing staged to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh plugins.json index"
+          git push
