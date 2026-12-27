@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T12:21:02Z",
+  "generated_at": "2026-12-27T12:35:16Z",
   "stats": {
     "contributors_total": 30,
     "contributors_scanned": 30,
     "repos_scanned": 116,
-    "xml_files_checked": 426,
+    "xml_files_checked": 428,
     "non_plugin_xml_skipped": 60,
-    "plugins_indexed": 366,
-    "new_plugins_detected": 0,
+    "plugins_indexed": 368,
+    "new_plugins_detected": 2,
     "error_count": 0,
     "rate_limited": false
   },
@@ -244,8 +244,8 @@
       "added": null,
       "status": "ok",
       "repos_scanned": 1,
-      "xml_checked": 24,
-      "plugins_found": 24,
+      "xml_checked": 26,
+      "plugins_found": 26,
       "notes": []
     },
     {
@@ -574,7 +574,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/Aard_Winds_Epic.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/Aard_Winds_Epic.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -690,6 +690,25 @@
       "default_branch": "master",
       "pushed_at": "2026-05-04T23:14:07Z",
       "first_seen": null,
+      "archived": false
+    },
+    {
+      "name": "Aardwolf_Chaos_Map",
+      "author": "Sath",
+      "contributor": "Madrox",
+      "id": "e0af121daa3a4bf98f697854",
+      "version": "1.022",
+      "purpose": "Tracks your chaos portals and their landing locations. (chaosmap help)",
+      "date_written": "2023-04-17 11:00:00",
+      "language": "Lua",
+      "requires": "2.0",
+      "repo": "AardMadrox/aardwolf-plugins",
+      "path": "plugins/aard_chaosmap.xml",
+      "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/aard_chaosmap.xml",
+      "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/aard_chaosmap.xml",
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T21:37:04Z",
+      "first_seen": "2026-12-27",
       "archived": false
     },
     {
@@ -1961,7 +1980,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/BlackClawCrag.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/BlackClawCrag.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -1980,7 +1999,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/BlootReport.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/BlootReport.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -2075,7 +2094,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/ChaosCast.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/ChaosCast.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -2626,7 +2645,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/FHX.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/FHX.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -2664,7 +2683,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/FNotes.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/FNotes.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -3386,7 +3405,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/GenieMaze.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/GenieMaze.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -3481,7 +3500,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/Gradients.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/Gradients.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -3937,7 +3956,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/IMPGoals.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/IMPGoals.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -4070,7 +4089,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/Keycheck.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/Keycheck.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -4146,7 +4165,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/madbutt.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/madbutt.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -4165,7 +4184,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/Madrox_PluginManager.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/Madrox_PluginManager.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -4203,7 +4222,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/MarketWatch.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/MarketWatch.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -4222,7 +4241,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/MazeMobber.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/MazeMobber.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -4811,7 +4830,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/Nok3_DullTracker.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/Nok3_DullTracker.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -4851,6 +4870,25 @@
       "default_branch": "master",
       "pushed_at": "2026-12-15T17:06:12Z",
       "first_seen": null,
+      "archived": false
+    },
+    {
+      "name": "NoteReader",
+      "author": "Eric",
+      "contributor": "Madrox",
+      "id": "6e6f74657265616465723031",
+      "version": "1.3",
+      "purpose": "Clickable note list; clicked notes open in a miniwindow",
+      "date_written": "2026-12-25",
+      "language": "Lua",
+      "requires": "",
+      "repo": "AardMadrox/aardwolf-plugins",
+      "path": "plugins/NoteReader.xml",
+      "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/NoteReader.xml",
+      "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/NoteReader.xml",
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T21:37:04Z",
+      "first_seen": "2026-12-27",
       "archived": false
     },
     {
@@ -5096,7 +5134,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/Partroxis.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/Partroxis.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -5115,7 +5153,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/PKReport.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/PKReport.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -5286,7 +5324,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/PortalValue.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/PortalValue.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -5305,7 +5343,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/PotAndPapers.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/PotAndPapers.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -5381,7 +5419,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/PupPaths.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/PupPaths.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -5476,7 +5514,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/RankTracker.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/RankTracker.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -5590,7 +5628,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/ReportID.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/ReportID.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -5628,7 +5666,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/RetreatFnSucks.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/RetreatFnSucks.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
@@ -6388,7 +6426,7 @@
       "html_url": "https://github.com/AardMadrox/aardwolf-plugins/blob/main/plugins/Target.xml",
       "raw_url": "https://raw.githubusercontent.com/AardMadrox/aardwolf-plugins/main/plugins/Target.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:19:47Z",
+      "pushed_at": "2026-12-26T21:37:04Z",
       "first_seen": null,
       "archived": false
     },
