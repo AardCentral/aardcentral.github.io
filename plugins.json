@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:29:25Z",
+  "generated_at": "2026-12-30T13:36:13Z",
   "stats": {
     "contributors_total": 30,
     "contributors_scanned": 30,
@@ -7,7 +7,7 @@
     "xml_files_checked": 428,
     "non_plugin_xml_skipped": 60,
     "plugins_indexed": 368,
-    "new_plugins_detected": 3,
+    "new_plugins_detected": 0,
     "error_count": 0,
     "rate_limited": false
   },
@@ -2959,7 +2959,7 @@
       "contributor": "Rhuli",
       "id": "851abd634af2ccb051647d17",
       "version": "1.0",
-      "purpose": "Shows the next three Fractal events in a movable miniwindow, loaded from 'touch runes'",
+      "purpose": "Shows the next five Fractal events in a movable miniwindow, loaded from 'touch runes'",
       "date_written": "2026-12-20",
       "language": "Lua",
       "requires": "4.31",
@@ -2968,7 +2968,7 @@
       "html_url": "https://github.com/jaybopp82/AardRhuli/blob/main/fractal_timer.xml",
       "raw_url": "https://raw.githubusercontent.com/jaybopp82/AardRhuli/main/fractal_timer.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-29T00:19:10Z",
+      "pushed_at": "2026-12-30T01:43:30Z",
       "first_seen": null,
       "archived": false
     },
@@ -4260,7 +4260,7 @@
       "html_url": "https://github.com/jaybopp82/AardRhuli/blob/main/merge_reporter.xml",
       "raw_url": "https://raw.githubusercontent.com/jaybopp82/AardRhuli/main/merge_reporter.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-29T00:19:10Z",
+      "pushed_at": "2026-12-30T01:43:30Z",
       "first_seen": null,
       "archived": false
     },
@@ -5647,7 +5647,7 @@
       "html_url": "https://github.com/jaybopp82/AardRhuli/blob/main/reskin_reporter.xml",
       "raw_url": "https://raw.githubusercontent.com/jaybopp82/AardRhuli/main/reskin_reporter.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-29T00:19:10Z",
+      "pushed_at": "2026-12-30T01:43:30Z",
       "first_seen": null,
       "archived": false
     },
@@ -5951,7 +5951,7 @@
       "html_url": "https://github.com/jaybopp82/AardRhuli/blob/main/sh_report.xml",
       "raw_url": "https://raw.githubusercontent.com/jaybopp82/AardRhuli/main/sh_report.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-29T00:19:10Z",
+      "pushed_at": "2026-12-30T01:43:30Z",
       "first_seen": null,
       "archived": false
     },
@@ -6027,7 +6027,7 @@
       "html_url": "https://github.com/jaybopp82/AardRhuli/blob/main/skinner_enhanced.xml",
       "raw_url": "https://raw.githubusercontent.com/jaybopp82/AardRhuli/main/skinner_enhanced.xml",
       "default_branch": "main",
-      "pushed_at": "2026-12-29T00:19:10Z",
+      "pushed_at": "2026-12-30T01:43:30Z",
       "first_seen": null,
       "archived": false
     },
