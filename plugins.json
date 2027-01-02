@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:27:20Z",
+  "generated_at": "2027-01-02T12:57:43Z",
   "stats": {
     "contributors_total": 30,
     "contributors_scanned": 30,
@@ -7,7 +7,7 @@
     "xml_files_checked": 429,
     "non_plugin_xml_skipped": 60,
     "plugins_indexed": 369,
-    "new_plugins_detected": 1,
+    "new_plugins_detected": 0,
     "error_count": 0,
     "rate_limited": false
   },
